@@ -1,4 +1,7 @@
+
 # dsh-compact-enhanced
+
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/imrcpan/dsh-compact-enhanced)
 
 An enhanced compaction plugin for DeepSeek Harness: queueable, cancellable, and with user-friendly status hints.
 
